@@ -1,0 +1,7 @@
+.env
+*.pyc
+__pycache__/
+results/cold_storage/
+*.egg-info/
+.venv/
+venv/
